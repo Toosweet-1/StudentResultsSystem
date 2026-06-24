@@ -1,0 +1,14 @@
+C:\Users\user\StudentResults\bin\Debug\net8.0\StudentResults.exe
+C:\Users\user\StudentResults\bin\Debug\net8.0\StudentResults.deps.json
+C:\Users\user\StudentResults\bin\Debug\net8.0\StudentResults.runtimeconfig.json
+C:\Users\user\StudentResults\bin\Debug\net8.0\StudentResults.dll
+C:\Users\user\StudentResults\bin\Debug\net8.0\StudentResults.pdb
+C:\Users\user\StudentResults\obj\Debug\net8.0\StudentResults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\StudentResults\obj\Debug\net8.0\StudentResults.AssemblyInfoInputs.cache
+C:\Users\user\StudentResults\obj\Debug\net8.0\StudentResults.AssemblyInfo.cs
+C:\Users\user\StudentResults\obj\Debug\net8.0\StudentResults.csproj.CoreCompileInputs.cache
+C:\Users\user\StudentResults\obj\Debug\net8.0\StudentResults.dll
+C:\Users\user\StudentResults\obj\Debug\net8.0\refint\StudentResults.dll
+C:\Users\user\StudentResults\obj\Debug\net8.0\StudentResults.pdb
+C:\Users\user\StudentResults\obj\Debug\net8.0\StudentResults.genruntimeconfig.cache
+C:\Users\user\StudentResults\obj\Debug\net8.0\ref\StudentResults.dll
